@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: orderflow
+  jpa:
+    open-in-view: false
+  profiles:
+    default: dev
+
+server:
+  port: 8080
+
+orderflow:
+  environment: default
